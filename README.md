@@ -111,10 +111,11 @@ entre o ambiente Keil/MDK e o GCC:
 | `Source/AppMessages.cpp` | Define variáveis globais (`IDIOMA`, `flagEstado`, `portab` …) e stubs de funções que originalmente estavam em `Source/cidepe/` (MdlMSG.cpp, Modo0.c) |
 | `Source/Includes/stm32f4_periph_compat.h` | Mapeia registros USART mais novos (ISR/ICR/TDR/RDR, de STM32L4/F0) para os registros STM32F4 (SR/DR). Também mapeia `__nop()` → `__NOP()` |
 | `Source/Includes/Mdlmsg.h` | Shim que substitui `Source/cidepe/MdlMSG.h` com as constantes e declarações necessárias |
-| `Source/Includes/HdsLCD.h` | Shim de capitalização (inclui `hdsLcd.h`) |
-| `Source/Includes/HdsLcd.h` | Shim de capitalização (inclui `hdsLcd.h`) |
-| `Source/Includes/HdsDisplay.h` | Shim de capitalização (inclui `Hdsdisplay.h`) |
-| `Source/Includes/HdsGpio.h` / `Hdsgpio.h` | Shims de capitalização |
+| `Source/Includes/HdsLCD.h` | Shim de capitalização para `specialchars.c` (inclui `hdsLcd.h`) |
+| `Source/Includes/HdsLcd.h` | Shim de capitalização para `MdlLcd.cpp` (inclui `hdsLcd.h`) |
+| `Source/Includes/HdsDisplay.h` | Shim de capitalização para `Application.cpp` (inclui `Hdsdisplay.h`) |
+| `Source/Includes/hdsGpio.h` | Shim de capitalização para `HdsDma.cpp` (inclui `HdsGpio.h`) |
+| `Source/Includes/Hdsgpio.h` | Shim de capitalização para `HdsMux.cpp` (inclui `HdsGpio.h`) |
 | `Source/Includes/lcd.h` | Shim: inclui `hdsLcd.h` em vez do driver LCD do PIC |
 | `Source/Includes/MdlEnsaioanalogico.h` | Shim de capitalização |
 | `Source/Includes/Main.h` | Shim: inclui `main.h` |
