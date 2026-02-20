@@ -1,0 +1,14 @@
+# Build artifacts (Makefile build output)
+build/
+
+# STM32CubeIDE project artifacts
+Debug/
+Release/
+*.su
+*.cyclo
+*.d
+*.o
+
+# Editor temporaries
+*.bak
+*~

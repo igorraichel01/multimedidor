@@ -1,53 +1,90 @@
 /******************************************************************************/
-/* RETARGET.C: 'Retarget' layer for target-dependent low level functions      */
+/* RETARGET.C: Newlib syscall stubs for GCC / arm-none-eabi                   */
+/*                                                                            */
+/* Replaces the original Keil-specific retarget layer so the project         */
+/* compiles with arm-none-eabi-gcc.  The same UART output is preserved.      */
 /******************************************************************************/
-/* This file is part of the uVision/ARM development tools.                    */
-/* Copyright (c) 2005 Keil Software. All rights reserved.                     */
-/* This software may only be used under the terms of a valid, current,        */
-/* end user licence from KEIL for a compatible version of KEIL software       */
-/* development tools. Nothing else gives you the right to use this software.  */
-/******************************************************************************/
-
-#include <stdio.h>
-#include <time.h>
-#include <rt_misc.h>
+#include <errno.h>
+#include <sys/stat.h>
+#include <sys/unistd.h>
 #include "stm32f4xx_hal.h"
 #include "main.h"
 
-#pragma import(__use_no_semihosting_swi)
-
-
-//extern int  sendchar(int ch);  /* in Serial.c */
-//extern int  getkey(void);      /* in Serial.c */
-//extern long timeval;           /* in Time.c   */
-
-
-struct __FILE { int handle; /* Add whatever you need here */ };
-FILE __stdout;
-FILE __stdin;
-
-
-int fputc(int ch, FILE *f) {
- // return ( HAL_UART_Transmit(&huart1, (uint8_t *)&ch, 1, 0xFFFF));
+/* Redirect standard output / error to UART1 */
+int _write(int fd, char *buf, int len)
+{
+    if (fd == STDOUT_FILENO || fd == STDERR_FILENO) {
+        HAL_UART_Transmit(&huart1, (uint8_t *)buf, (uint16_t)len, HAL_MAX_DELAY);
+        return len;
+    }
+    errno = EBADF;
+    return -1;
 }
 
-int fgetc(FILE *f) {
-  //return (sendchar(getkey()));
-  return 0;
+/* Minimal _read stub (no input device configured) */
+int _read(int fd, char *buf, int len)
+{
+    (void)fd; (void)buf; (void)len;
+    return 0;
 }
 
-
-int ferror(FILE *f) {
-  /* Your implementation of ferror */
-  return EOF;
+/* Required by newlib when no OS is present */
+void _exit(int status)
+{
+    (void)status;
+    while (1) {}
 }
 
+int _getpid(void) { return 1; }
 
-void _ttywrch(int ch) {
-   HAL_UART_Transmit(&huart1, (uint8_t *)&ch, 1, 0xFFFF);
+int _kill(int pid, int sig)
+{
+    (void)pid; (void)sig;
+    errno = EINVAL;
+    return -1;
 }
 
-
-void _sys_exit(int return_code) {
-  while (1);    /* endless loop */
+int _fstat(int fd, struct stat *st)
+{
+    (void)fd;
+    st->st_mode = S_IFCHR;
+    return 0;
 }
+
+int _isatty(int fd)
+{
+    (void)fd;
+    return 1;
+}
+
+int _lseek(int fd, int ptr, int dir)
+{
+    (void)fd; (void)ptr; (void)dir;
+    return 0;
+}
+
+int _close(int fd)
+{
+    (void)fd;
+    return -1;
+}
+
+/* Heap allocation: newlib _sbrk uses this to grow the heap.
+ * The linker script defines _end (end of .bss) and _estack (top of RAM).
+ */
+extern char _end;
+extern char _estack;
+
+void *_sbrk(int incr)
+{
+    static char *heap_end = &_end;
+    char *prev_heap_end = heap_end;
+
+    if (heap_end + incr > &_estack) {
+        errno = ENOMEM;
+        return (void *)-1;
+    }
+    heap_end += incr;
+    return (void *)prev_heap_end;
+}
+

@@ -5,7 +5,7 @@
  *   Data..........: 27/09/2012                                                *
  *   Atualizacao...: xx/xx/xxxx                                                *
  *   Projeto.......:                                                           *
- *   Programador...: Laércio Oliveira                                          *
+ *   Programador...: Laï¿½rcio Oliveira                                          *
  *   Compilador....:                                                           *
  *   Descricao.....: Trata Teclado                                             *
  *******************************************************************************/
@@ -14,6 +14,7 @@
 #define _TECLADO_
 
 #include "InventTypes.h"
+#include "stm32f4_periph_compat.h"
 #include "HdsGpio.h"
 
 #define NUMLINHAS	4
@@ -27,7 +28,7 @@
 
 #define TEMPO_BUZZER_TECLADO  100
 
-//! Definição dos pinos do telclado
+//! Definiï¿½ï¿½o dos pinos do telclado
 #define COLUNA_1_PORT   GPIOB
 #define COLUNA_1_BIT    GPIO_PIN_7
 #define TEC_COLUNA_1 	COLUNA_1_PORT,COLUNA_1_BIT

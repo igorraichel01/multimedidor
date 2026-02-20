@@ -2,10 +2,11 @@
 #define HdsCommH
 
 #include "InventTypes.h"
+#include "stm32f4_periph_compat.h"
 
 #define _DEBUG_SERIAL
 
-//! Portas de comunicaçãp
+//! Portas de comunicaï¿½ï¿½p
 
 //Porta optica UART 1
 #define UART1_TX_PIN 	GPIO_PIN_4
@@ -33,8 +34,8 @@
 
 
 
-#define TX_SIZE        400        //!< Tamanho do buffer de transmissão da porta remota
-#define RX_SIZE        400        //!< Tamanho do buffer de recepção da porta remota
+#define TX_SIZE        400        //!< Tamanho do buffer de transmissï¿½o da porta remota
+#define RX_SIZE        400        //!< Tamanho do buffer de recepï¿½ï¿½o da porta remota
 #define RX_END_FRAME_TIMEOUT     5    //5ms
 
 
@@ -55,7 +56,7 @@ typedef enum {
 	CERROR             //!< Uma ocorrencia de erro
 } ECommState;
 
-//Estados da comunicação ABNT
+//Estados da comunicaï¿½ï¿½o ABNT
 typedef enum
 {
   ABNT_WAIT_COMMAND, //
@@ -81,12 +82,12 @@ typedef enum {
 	NUM_ANBNT_PORTS
 } EPorts;
 
-//! tipos para desconexão
+//! tipos para desconexï¿½o
 typedef enum {
-	OPTICAL_WAIT_CONNECT,     //!< Para a contagem da desconexão
-	OPTICAL_CONNECTED,          //!< Executa a monitoração da porta ótica
-	OPTICAL_WAIT_DISCONNECT,     //!< Inicia a contagem da para desconexão da porta ótica
-    OPTICAL_CLOSE_SESSION,       //!< para encerrar a sessão de comunicação 
+	OPTICAL_WAIT_CONNECT,     //!< Para a contagem da desconexï¿½o
+	OPTICAL_CONNECTED,          //!< Executa a monitoraï¿½ï¿½o da porta ï¿½tica
+	OPTICAL_WAIT_DISCONNECT,     //!< Inicia a contagem da para desconexï¿½o da porta ï¿½tica
+    OPTICAL_CLOSE_SESSION,       //!< para encerrar a sessï¿½o de comunicaï¿½ï¿½o 
 	OPTICAL_DISCONNECTED
 
 } TOpticalState;     
@@ -96,33 +97,33 @@ typedef enum {
 			
 //! Define a estrutura que mapeia uma porta de comunicacao
 typedef struct {
-	ECommState PortState;  		//! Estado da porta de comunicação
+	ECommState PortState;  		//! Estado da porta de comunicaï¿½ï¿½o
 	
 
-	//! Recepção.
-	uint8_t* pRxBaseAdd;             //!< Endereco base do buffer de recepção da porta de comunicação.
-	uint16_t uiRxBufSize;            //!< Tamanho do buffer de recepção. Utilizado para gerenciar a fila circular
-	uint8_t* pRxFrameStart;          //!< Ponteiro para um frame válido recebido
+	//! Recepï¿½ï¿½o.
+	uint8_t* pRxBaseAdd;             //!< Endereco base do buffer de recepï¿½ï¿½o da porta de comunicaï¿½ï¿½o.
+	uint16_t uiRxBufSize;            //!< Tamanho do buffer de recepï¿½ï¿½o. Utilizado para gerenciar a fila circular
+	uint8_t* pRxFrameStart;          //!< Ponteiro para um frame vï¿½lido recebido
 	uint16_t uiRxFrameSize;          //!< numero de bytes recebidos no frame apontado por pRxFrameStart
 //	uint8_t* pRxCurrentStart;        //!< Ponteiro para o buffer de rx corrente
 	uint8_t* pRxCurrentPointer;      //!< Ponteiro corrente para buffer de rx
 	uint16_t uiBytesReceived;        //!< numero de bytes recebidos
 	uint16_t uiRxTimeOut;            //!< Define o timeout de rx entre bytes (final de frame)
-//	uint16_t uiSyncTimeout;          //!< Timeout apos a recepção dou transmissao de um frame
+//	uint16_t uiSyncTimeout;          //!< Timeout apos a recepï¿½ï¿½o dou transmissao de um frame
     uint16_t uiAnswerTimeout;          //!< Timeout para respota ou Ack 
 
-	//! Transmissão.
+	//! Transmissï¿½o.
 	uint8_t* pTxBaseAdd;             //!< Pointer para o buffer de transmissao
 	uint16_t uiTxBufSize;            //!< Tamanho do buffer de tx, utilizado para gerencia da fila circular
-	uint8_t* pTxFrameStart;          //!<  Aponta para endereço de inicio do buffer de  tx
+	uint8_t* pTxFrameStart;          //!<  Aponta para endereï¿½o de inicio do buffer de  tx
 	uint16_t uiTxFrameSize;          //!< tamanho do frame a ser transmitido
-	uint8_t* pTxCurrentPointer;      //!< Ponteiro atual para o buffer de transmissão
+	uint8_t* pTxCurrentPointer;      //!< Ponteiro atual para o buffer de transmissï¿½o
 	uint16_t uiBytesSent;            //!< Quantidade de bytes enviados
 
 
 	//! Registradores da Serial.
-	uint32_t* pRXREG;                 //!< Endereço do UART Rx register.
-	uint32_t* pTXREG;                 //!< Endereço do UART Tx register.
+	uint32_t* pRXREG;                 //!< Endereï¿½o do UART Rx register.
+	uint32_t* pTXREG;                 //!< Endereï¿½o do UART Tx register.
 
 	uint32_t* pUsart_SR;		        //!< CTS LBD TXE TC RXNE IDLE ORE NF FE PE
 	uint32_t* pUsart_CR1;				//!< OVER8 Reserved UE M WAKE PCE PS PEIE TXEIE TCIE RXNEIE IDLEIE TE RE RWU SBK
@@ -136,10 +137,10 @@ typedef struct {
 		struct {
 			uint8_t //RxOccured :1,   //!< Sinaliza bytes sendo recebidos
 					//SyncControl :1,   //!< Controle to tempo de idle
-					//Sync :1,          //!< Sinaliza a condição de sync, tempo de idle expirou
-					//CountFinalTx :1, //!< Sinaliza que o timer está contando o tempo de término de transmissão
-					//RXAutoStart :1,   //!< Auto-reinicio ativado após a transmissão
-					PassWriting :1,   //!< Senha de escrita válida recebida
+					//Sync :1,          //!< Sinaliza a condiï¿½ï¿½o de sync, tempo de idle expirou
+					//CountFinalTx :1, //!< Sinaliza que o timer estï¿½ contando o tempo de tï¿½rmino de transmissï¿½o
+					//RXAutoStart :1,   //!< Auto-reinicio ativado apï¿½s a transmissï¿½o
+					PassWriting :1,   //!< Senha de escrita vï¿½lida recebida
 					PassReading :1,   //!< Senha recebida para leitura
 					Free :6;
 		} Bits;
@@ -150,11 +151,11 @@ typedef struct {
 class TSerialComm {
 private:
 
-	uint64_t _ulmilliSecondTimeout;   //! usado para timeout da recepção
+	uint64_t _ulmilliSecondTimeout;   //! usado para timeout da recepï¿½ï¿½o
 
 	//! Buffers de comunicacao
-	uint8_t _ucTxBuf[TX_SIZE]; //!< Buffer de transmissão
-	uint8_t _ucRxBuf[RX_SIZE]; //!< Buffer de recepção
+	uint8_t _ucTxBuf[TX_SIZE]; //!< Buffer de transmissï¿½o
+	uint8_t _ucRxBuf[RX_SIZE]; //!< Buffer de recepï¿½ï¿½o
 
 	//!Configura os pinos do processador
 	void _ConfigurePins(void);
@@ -167,16 +168,16 @@ private:
 	//! Limpa a Uart RX
 	uint8_t _FlushRx();
 
-	//! Reinicia ponteiros de recepção
+	//! Reinicia ponteiros de recepï¿½ï¿½o
 	void _ResetRxPointers();
 
-	//! Habilita Recepção
+	//! Habilita Recepï¿½ï¿½o
 	void _EnableRx();
-	//! Desabilita  Recepção
+	//! Desabilita  Recepï¿½ï¿½o
 	void _DisableRx();
-	//! Habilita Transmissão
+	//! Habilita Transmissï¿½o
 	void _EnableTx();
-	//! Desabilita Transmissão
+	//! Desabilita Transmissï¿½o
 	void _DisableTx();
 
 public:
@@ -207,13 +208,13 @@ public:
     //! Rotina para debug pela serial 
     void SendDebug(uint8_t * buf, uint16_t ulsize); 
 
-	//Retorna o estado do canal de comunicação
+	//Retorna o estado do canal de comunicaï¿½ï¿½o
 	ECommState GetState();
 
 	//! Tamanho dos dados recebidos
 	uint16_t GetRxlen();
 
-	//!ponteiro para onde os dados estão armazenados.
+	//!ponteiro para onde os dados estï¿½o armazenados.
 	uint8_t * GetRxPtrBuffer();
 
 
