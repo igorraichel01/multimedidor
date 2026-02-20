@@ -149,6 +149,7 @@ If you previously used the Keil project, **use the `.ioc` file and CubeIDE workf
 
 | Symptom | Fix |
 |---|---|
+| *"Nothing to build for project MulticronometroUsb"* | This means CDT could not find source files. Cause: project was not refreshed after import. Fix: right-click the project → **Refresh** (F5), then **Project → Clean…**, then **Ctrl+B**. If it persists, close the project and re-import via **File → Open Projects from File System…** |
 | *"Unable to generate command line"* in CDT | Ensure the project has the STM32CubeIDE nature. Re-import from File System if needed. |
 | Build fails with *make not found* | STM32CubeIDE's managed build does not need `make` on PATH. Verify the active build configuration is **Debug** or **Release** (not a custom external Makefile target). |
 | USB device not detected | Confirm VBUS power supply. The STM32F401 does not supply VBUS internally; external +5 V on PA11/PA12 VBUS pin is required. |
