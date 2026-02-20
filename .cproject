@@ -1,51 +1,265 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <?fileVersion 4.0.0?><cproject storage_type_id="org.eclipse.cdt.core.XmlProjectDescriptionStorage">
-	<storageModule moduleId="org.eclipse.cdt.core.settings">
-		<cconfiguration id="0.1970803274">
-			<storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="0.1970803274" moduleId="org.eclipse.cdt.core.settings" name="Default">
-				<externalSettings/>
-				<extensions>
-					<extension id="org.eclipse.cdt.core.GASErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
-					<extension id="org.eclipse.cdt.core.GmakeErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
-					<extension id="org.eclipse.cdt.core.GLDErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
-					<extension id="org.eclipse.cdt.core.VCErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
-					<extension id="org.eclipse.cdt.core.CWDLocator" point="org.eclipse.cdt.core.ErrorParser"/>
-					<extension id="org.eclipse.cdt.core.GCCErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
-				</extensions>
-			</storageModule>
-			<storageModule moduleId="cdtBuildSystem" version="4.0.0">
-				<configuration artifactName="${ProjName}" buildProperties="" description="" id="0.1970803274" name="Default" optionalBuildProperties="org.eclipse.cdt.docker.launcher.containerbuild.property.volumes=,org.eclipse.cdt.docker.launcher.containerbuild.property.selectedvolumes=" parent="org.eclipse.cdt.build.core.prefbase.cfg">
-					<folderInfo id="0.1970803274." name="/" resourcePath="">
-						<toolChain id="org.eclipse.cdt.build.core.prefbase.toolchain.454572652" name="No ToolChain" resourceTypeBasedDiscovery="false" superClass="org.eclipse.cdt.build.core.prefbase.toolchain">
-							<targetPlatform id="org.eclipse.cdt.build.core.prefbase.toolchain.454572652.1550066141" name=""/>
-							<builder id="org.eclipse.cdt.build.core.settings.default.builder.2128272542" keepEnvironmentInBuildfile="false" managedBuildOn="false" name="Gnu Make Builder" superClass="org.eclipse.cdt.build.core.settings.default.builder"/>
-							<tool id="org.eclipse.cdt.build.core.settings.holder.libs.177796299" name="holder for library settings" superClass="org.eclipse.cdt.build.core.settings.holder.libs"/>
-							<tool id="org.eclipse.cdt.build.core.settings.holder.1788291034" name="Assembly" superClass="org.eclipse.cdt.build.core.settings.holder">
-								<inputType id="org.eclipse.cdt.build.core.settings.holder.inType.1455304017" languageId="org.eclipse.cdt.core.assembly" languageName="Assembly" sourceContentType="org.eclipse.cdt.core.asmSource" superClass="org.eclipse.cdt.build.core.settings.holder.inType"/>
-							</tool>
-							<tool id="org.eclipse.cdt.build.core.settings.holder.485019249" name="GNU C++" superClass="org.eclipse.cdt.build.core.settings.holder">
-								<inputType id="org.eclipse.cdt.build.core.settings.holder.inType.321503058" languageId="org.eclipse.cdt.core.g++" languageName="GNU C++" sourceContentType="org.eclipse.cdt.core.cxxSource,org.eclipse.cdt.core.cxxHeader" superClass="org.eclipse.cdt.build.core.settings.holder.inType"/>
-							</tool>
-							<tool id="org.eclipse.cdt.build.core.settings.holder.1685368580" name="GNU C" superClass="org.eclipse.cdt.build.core.settings.holder">
-								<inputType id="org.eclipse.cdt.build.core.settings.holder.inType.438932043" languageId="org.eclipse.cdt.core.gcc" languageName="GNU C" sourceContentType="org.eclipse.cdt.core.cSource,org.eclipse.cdt.core.cHeader" superClass="org.eclipse.cdt.build.core.settings.holder.inType"/>
-							</tool>
-						</toolChain>
-					</folderInfo>
-				</configuration>
-			</storageModule>
-			<storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
-		</cconfiguration>
-	</storageModule>
-	<storageModule moduleId="cdtBuildSystem" version="4.0.0">
-		<project id="multicronometro_usb.null.988711324" name="multicronometro_usb"/>
-	</storageModule>
-	<storageModule moduleId="scannerConfiguration">
-		<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
-		<scannerConfigBuildInfo instanceId="0.1970803274">
-			<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
-		</scannerConfigBuildInfo>
-	</storageModule>
-	<storageModule moduleId="org.eclipse.cdt.core.LanguageSettingsProviders"/>
-	<storageModule moduleId="refreshScope"/>
-	<storageModule moduleId="org.eclipse.cdt.make.core.buildtargets"/>
+  <storageModule moduleId="org.eclipse.cdt.core.settings">
+    <cconfiguration id="com.st.stm32cube.ide.mcu.gnu.cross.config.debug.1">
+      <storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="com.st.stm32cube.ide.mcu.gnu.cross.config.debug.1" moduleId="org.eclipse.cdt.core.settings" name="Debug">
+        <externalSettings/>
+        <extensions>
+          <extension id="org.eclipse.cdt.core.ELF" point="org.eclipse.cdt.core.BinaryParser"/>
+          <extension id="org.eclipse.cdt.core.GASErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+          <extension id="org.eclipse.cdt.core.GmakeErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+          <extension id="org.eclipse.cdt.core.GLDErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+          <extension id="org.eclipse.cdt.core.GCCErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+        </extensions>
+      </storageModule>
+      <storageModule moduleId="cdtBuildSystem" version="4.0.0">
+        <configuration artifactExtension="elf" artifactName="${ProjName}" buildArtefactType="org.eclipse.cdt.build.core.buildArtefactType.exe" buildProperties="org.eclipse.cdt.build.core.buildArtefactType=org.eclipse.cdt.build.core.buildArtefactType.exe,org.eclipse.cdt.build.core.buildType=org.eclipse.cdt.build.core.buildType.debug" cleanCommand="rm -rf" description="Debug build" enabledIncrementalBuild="true" id="com.st.stm32cube.ide.mcu.gnu.cross.config.debug.1" name="Debug" parent="com.st.stm32cube.ide.mcu.gnu.cross.config.debug">
+          <folderInfo id="com.st.stm32cube.ide.mcu.gnu.cross.config.debug.1." name="/" resourcePath="">
+            <toolChain id="com.st.stm32cube.ide.mcu.gnu.cross.base.toolchain.debug.1" name="MCU ARM GCC" superClass="com.st.stm32cube.ide.mcu.gnu.cross.base.toolchain.debug">
+              <option id="com.st.stm32cube.ide.mcu.option.internal.toolchain.type.1" name="Internal Toolchain Type" superClass="com.st.stm32cube.ide.mcu.option.internal.toolchain.type" value="com.st.stm32cube.ide.mcu.gnu.cross" valueType="string"/>
+              <option id="com.st.stm32cube.ide.mcu.option.internal.toolchain.version.1" name="Internal Toolchain Version" superClass="com.st.stm32cube.ide.mcu.option.internal.toolchain.version" value="10.3-2021.10" valueType="string"/>
+              <option id="com.st.stm32cube.ide.mcu.gnu.cross.option.target.family.1" name="MCU Family" superClass="com.st.stm32cube.ide.mcu.gnu.cross.option.target.family" value="com.st.stm32cube.ide.mcu.gnu.cross.option.target.family.stm32f4" valueType="enumerated"/>
+              <option id="com.st.stm32cube.ide.mcu.gnu.cross.option.target.cpu.1" name="CPU" superClass="com.st.stm32cube.ide.mcu.gnu.cross.option.target.cpu" value="com.st.stm32cube.ide.mcu.gnu.cross.option.target.cpu.cortex-m4" valueType="enumerated"/>
+              <option id="com.st.stm32cube.ide.mcu.gnu.cross.option.target.fpu.1" name="FPU" superClass="com.st.stm32cube.ide.mcu.gnu.cross.option.target.fpu" value="com.st.stm32cube.ide.mcu.gnu.cross.option.target.fpu.fpv4-sp-d16" valueType="enumerated"/>
+              <option id="com.st.stm32cube.ide.mcu.gnu.cross.option.target.floatabi.1" name="Float ABI" superClass="com.st.stm32cube.ide.mcu.gnu.cross.option.target.floatabi" value="com.st.stm32cube.ide.mcu.gnu.cross.option.target.floatabi.hard" valueType="enumerated"/>
+              <targetPlatform archList="all" binaryParser="org.eclipse.cdt.core.ELF" id="com.st.stm32cube.ide.mcu.gnu.cross.platform.1" isAbstract="false" osList="all" superClass="com.st.stm32cube.ide.mcu.gnu.cross.platform"/>
+              <builder buildPath="${workspace_loc:/${ProjName}/Debug}" id="com.st.stm32cube.ide.mcu.gnu.cross.builder.1" keepEnvironmentInBuildfile="false" managedBuildOn="true" name="MCU ARM GCC Builder" superClass="com.st.stm32cube.ide.mcu.gnu.cross.builder"/>
+              <tool id="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.debug.1" name="MCU GCC Compiler" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.debug">
+                <option id="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.debuglevel.1" name="Debug Level" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.debuglevel" value="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.debuglevel.g3" valueType="enumerated"/>
+                <option id="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.optimization.level.1" name="Optimization Level" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.optimization.level" value="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.optimization.level.none" valueType="enumerated"/>
+                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.definedsymbols.1" name="Define Symbols (-D)" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.definedsymbols" valueType="definedSymbols">
+                  <listOptionValue builtIn="false" value="USE_HAL_DRIVER"/>
+                  <listOptionValue builtIn="false" value="STM32F401xC"/>
+                  <listOptionValue builtIn="false" value="DEBUG"/>
+                </option>
+                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.includepaths.1" name="Include Paths (-I)" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.includepaths" valueType="includePath">
+                  <listOptionValue builtIn="false" value="../Core/Inc"/>
+                  <listOptionValue builtIn="false" value="../FATFS/App"/>
+                  <listOptionValue builtIn="false" value="../FATFS/Target"/>
+                  <listOptionValue builtIn="false" value="../USB_HOST/App"/>
+                  <listOptionValue builtIn="false" value="../USB_HOST/Target"/>
+                  <listOptionValue builtIn="false" value="../Drivers/STM32F4xx_HAL_Driver/Inc"/>
+                  <listOptionValue builtIn="false" value="../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy"/>
+                  <listOptionValue builtIn="false" value="../Middlewares/Third_Party/FatFs/src"/>
+                  <listOptionValue builtIn="false" value="../Middlewares/ST/STM32_USB_Host_Library/Core/Inc"/>
+                  <listOptionValue builtIn="false" value="../Middlewares/ST/STM32_USB_Host_Library/Class/MSC/Inc"/>
+                  <listOptionValue builtIn="false" value="../Drivers/CMSIS/Device/ST/STM32F4xx/Include"/>
+                  <listOptionValue builtIn="false" value="../Drivers/CMSIS/Include"/>
+                  <listOptionValue builtIn="false" value="../Source/Includes"/>
+                </option>
+                <option id="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.otherflags.1" name="Other flags" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.otherflags" value="-ffunction-sections -fdata-sections -fstack-usage -fcyclomatic-complexity --specs=nano.specs" valueType="string"/>
+                <inputType id="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.input.1" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.input"/>
+              </tool>
+              <tool id="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.debug.1" name="MCU G++ Compiler" superClass="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.debug">
+                <option id="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.debuglevel.1" name="Debug Level" superClass="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.debuglevel" value="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.debuglevel.g3" valueType="enumerated"/>
+                <option id="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.optimization.level.1" name="Optimization Level" superClass="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.optimization.level" value="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.optimization.level.none" valueType="enumerated"/>
+                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.definedsymbols.1" name="Define Symbols (-D)" superClass="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.definedsymbols" valueType="definedSymbols">
+                  <listOptionValue builtIn="false" value="USE_HAL_DRIVER"/>
+                  <listOptionValue builtIn="false" value="STM32F401xC"/>
+                  <listOptionValue builtIn="false" value="DEBUG"/>
+                </option>
+                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.includepaths.1" name="Include Paths (-I)" superClass="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.includepaths" valueType="includePath">
+                  <listOptionValue builtIn="false" value="../Core/Inc"/>
+                  <listOptionValue builtIn="false" value="../FATFS/App"/>
+                  <listOptionValue builtIn="false" value="../FATFS/Target"/>
+                  <listOptionValue builtIn="false" value="../USB_HOST/App"/>
+                  <listOptionValue builtIn="false" value="../USB_HOST/Target"/>
+                  <listOptionValue builtIn="false" value="../Drivers/STM32F4xx_HAL_Driver/Inc"/>
+                  <listOptionValue builtIn="false" value="../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy"/>
+                  <listOptionValue builtIn="false" value="../Middlewares/Third_Party/FatFs/src"/>
+                  <listOptionValue builtIn="false" value="../Middlewares/ST/STM32_USB_Host_Library/Core/Inc"/>
+                  <listOptionValue builtIn="false" value="../Middlewares/ST/STM32_USB_Host_Library/Class/MSC/Inc"/>
+                  <listOptionValue builtIn="false" value="../Drivers/CMSIS/Device/ST/STM32F4xx/Include"/>
+                  <listOptionValue builtIn="false" value="../Drivers/CMSIS/Include"/>
+                  <listOptionValue builtIn="false" value="../Source/Includes"/>
+                </option>
+                <option id="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.otherflags.1" name="Other flags" superClass="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.otherflags" value="-ffunction-sections -fdata-sections -fstack-usage -fcyclomatic-complexity --specs=nano.specs -fno-rtti -fno-exceptions -fno-use-cxa-atexit" valueType="string"/>
+                <inputType id="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.input.1" superClass="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.input"/>
+              </tool>
+              <tool id="com.st.stm32cube.ide.mcu.gnu.cross.assembler.debug.1" name="MCU GCC Assembler" superClass="com.st.stm32cube.ide.mcu.gnu.cross.assembler.debug">
+                <option id="com.st.stm32cube.ide.mcu.gnu.cross.assembler.option.debuglevel.1" name="Debug Level" superClass="com.st.stm32cube.ide.mcu.gnu.cross.assembler.option.debuglevel" value="com.st.stm32cube.ide.mcu.gnu.cross.assembler.option.debuglevel.g3" valueType="enumerated"/>
+                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.st.stm32cube.ide.mcu.gnu.cross.assembler.option.includepaths.1" name="Include Paths (-I)" superClass="com.st.stm32cube.ide.mcu.gnu.cross.assembler.option.includepaths" valueType="includePath">
+                  <listOptionValue builtIn="false" value="../Core/Inc"/>
+                </option>
+                <inputType id="com.st.stm32cube.ide.mcu.gnu.cross.assembler.input.1" superClass="com.st.stm32cube.ide.mcu.gnu.cross.assembler.input"/>
+              </tool>
+              <tool id="com.st.stm32cube.ide.mcu.gnu.cross.c.linker.debug.1" name="MCU GCC Linker" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.linker.debug">
+                <option id="com.st.stm32cube.ide.mcu.gnu.cross.c.linker.option.script.1" name="Linker Script (-T)" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.linker.option.script" value="../STM32F401CCUx_FLASH.ld" valueType="string"/>
+                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.st.stm32cube.ide.mcu.gnu.cross.c.linker.option.libs.1" name="Libraries (-l)" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.linker.option.libs" valueType="libs">
+                  <listOptionValue builtIn="false" value=":libnosys.a"/>
+                </option>
+                <option id="com.st.stm32cube.ide.mcu.gnu.cross.c.linker.option.otherflags.1" name="Other flags" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.linker.option.otherflags" value="-Wl,-Map=${BuildArtifactFileBaseName}.map -Wl,--gc-sections --specs=nano.specs -Wl,--start-group -lc -lm -Wl,--end-group" valueType="string"/>
+                <inputType id="com.st.stm32cube.ide.mcu.gnu.cross.c.linker.input.1" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.linker.input"/>
+              </tool>
+              <tool id="com.st.stm32cube.ide.mcu.gnu.cross.archiver.1" name="MCU GCC Archiver" superClass="com.st.stm32cube.ide.mcu.gnu.cross.archiver"/>
+              <tool id="com.st.stm32cube.ide.mcu.gnu.cross.objcopy.debug.1" name="MCU GCC Object Copy" superClass="com.st.stm32cube.ide.mcu.gnu.cross.objcopy.debug">
+                <option id="com.st.stm32cube.ide.mcu.gnu.cross.objcopy.option.outputformat.1" name="Output file format (-O)" superClass="com.st.stm32cube.ide.mcu.gnu.cross.objcopy.option.outputformat" value="com.st.stm32cube.ide.mcu.gnu.cross.objcopy.option.outputformat.ihex" valueType="enumerated"/>
+              </tool>
+              <tool id="com.st.stm32cube.ide.mcu.gnu.cross.size.debug.1" name="MCU GCC Size" superClass="com.st.stm32cube.ide.mcu.gnu.cross.size.debug"/>
+            </toolChain>
+          </folderInfo>
+          <sourceEntries>
+            <entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Core/Src"/>
+            <entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Core/Startup"/>
+            <entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Drivers/STM32F4xx_HAL_Driver/Src"/>
+            <entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="FATFS/App"/>
+            <entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="FATFS/Target"/>
+            <entry excluding="usbh_conf_template.c" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Middlewares/ST/STM32_USB_Host_Library/Core/Src"/>
+            <entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Middlewares/ST/STM32_USB_Host_Library/Class/MSC/Src"/>
+            <entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Middlewares/Third_Party/FatFs/src"/>
+            <entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="USB_HOST/App"/>
+            <entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="USB_HOST/Target"/>
+            <entry excluding="cidepe" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Source"/>
+          </sourceEntries>
+        </configuration>
+      </storageModule>
+      <storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+    </cconfiguration>
+    <cconfiguration id="com.st.stm32cube.ide.mcu.gnu.cross.config.release.1">
+      <storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="com.st.stm32cube.ide.mcu.gnu.cross.config.release.1" moduleId="org.eclipse.cdt.core.settings" name="Release">
+        <externalSettings/>
+        <extensions>
+          <extension id="org.eclipse.cdt.core.ELF" point="org.eclipse.cdt.core.BinaryParser"/>
+          <extension id="org.eclipse.cdt.core.GASErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+          <extension id="org.eclipse.cdt.core.GmakeErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+          <extension id="org.eclipse.cdt.core.GLDErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+          <extension id="org.eclipse.cdt.core.GCCErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+        </extensions>
+      </storageModule>
+      <storageModule moduleId="cdtBuildSystem" version="4.0.0">
+        <configuration artifactExtension="elf" artifactName="${ProjName}" buildArtefactType="org.eclipse.cdt.build.core.buildArtefactType.exe" buildProperties="org.eclipse.cdt.build.core.buildArtefactType=org.eclipse.cdt.build.core.buildArtefactType.exe,org.eclipse.cdt.build.core.buildType=org.eclipse.cdt.build.core.buildType.release" cleanCommand="rm -rf" description="Release build" enabledIncrementalBuild="true" id="com.st.stm32cube.ide.mcu.gnu.cross.config.release.1" name="Release" parent="com.st.stm32cube.ide.mcu.gnu.cross.config.release">
+          <folderInfo id="com.st.stm32cube.ide.mcu.gnu.cross.config.release.1." name="/" resourcePath="">
+            <toolChain id="com.st.stm32cube.ide.mcu.gnu.cross.base.toolchain.release.1" name="MCU ARM GCC" superClass="com.st.stm32cube.ide.mcu.gnu.cross.base.toolchain.release">
+              <option id="com.st.stm32cube.ide.mcu.option.internal.toolchain.type.2" name="Internal Toolchain Type" superClass="com.st.stm32cube.ide.mcu.option.internal.toolchain.type" value="com.st.stm32cube.ide.mcu.gnu.cross" valueType="string"/>
+              <option id="com.st.stm32cube.ide.mcu.option.internal.toolchain.version.2" name="Internal Toolchain Version" superClass="com.st.stm32cube.ide.mcu.option.internal.toolchain.version" value="10.3-2021.10" valueType="string"/>
+              <option id="com.st.stm32cube.ide.mcu.gnu.cross.option.target.family.2" name="MCU Family" superClass="com.st.stm32cube.ide.mcu.gnu.cross.option.target.family" value="com.st.stm32cube.ide.mcu.gnu.cross.option.target.family.stm32f4" valueType="enumerated"/>
+              <option id="com.st.stm32cube.ide.mcu.gnu.cross.option.target.cpu.2" name="CPU" superClass="com.st.stm32cube.ide.mcu.gnu.cross.option.target.cpu" value="com.st.stm32cube.ide.mcu.gnu.cross.option.target.cpu.cortex-m4" valueType="enumerated"/>
+              <option id="com.st.stm32cube.ide.mcu.gnu.cross.option.target.fpu.2" name="FPU" superClass="com.st.stm32cube.ide.mcu.gnu.cross.option.target.fpu" value="com.st.stm32cube.ide.mcu.gnu.cross.option.target.fpu.fpv4-sp-d16" valueType="enumerated"/>
+              <option id="com.st.stm32cube.ide.mcu.gnu.cross.option.target.floatabi.2" name="Float ABI" superClass="com.st.stm32cube.ide.mcu.gnu.cross.option.target.floatabi" value="com.st.stm32cube.ide.mcu.gnu.cross.option.target.floatabi.hard" valueType="enumerated"/>
+              <targetPlatform archList="all" binaryParser="org.eclipse.cdt.core.ELF" id="com.st.stm32cube.ide.mcu.gnu.cross.platform.2" isAbstract="false" osList="all" superClass="com.st.stm32cube.ide.mcu.gnu.cross.platform"/>
+              <builder buildPath="${workspace_loc:/${ProjName}/Release}" id="com.st.stm32cube.ide.mcu.gnu.cross.builder.2" keepEnvironmentInBuildfile="false" managedBuildOn="true" name="MCU ARM GCC Builder" superClass="com.st.stm32cube.ide.mcu.gnu.cross.builder"/>
+              <tool id="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.release.1" name="MCU GCC Compiler" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.release">
+                <option id="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.debuglevel.2" name="Debug Level" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.debuglevel" value="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.debuglevel.none" valueType="enumerated"/>
+                <option id="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.optimization.level.2" name="Optimization Level" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.optimization.level" value="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.optimization.level.optimizemore" valueType="enumerated"/>
+                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.definedsymbols.2" name="Define Symbols (-D)" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.definedsymbols" valueType="definedSymbols">
+                  <listOptionValue builtIn="false" value="USE_HAL_DRIVER"/>
+                  <listOptionValue builtIn="false" value="STM32F401xC"/>
+                  <listOptionValue builtIn="false" value="NDEBUG"/>
+                </option>
+                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.includepaths.2" name="Include Paths (-I)" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.includepaths" valueType="includePath">
+                  <listOptionValue builtIn="false" value="../Core/Inc"/>
+                  <listOptionValue builtIn="false" value="../FATFS/App"/>
+                  <listOptionValue builtIn="false" value="../FATFS/Target"/>
+                  <listOptionValue builtIn="false" value="../USB_HOST/App"/>
+                  <listOptionValue builtIn="false" value="../USB_HOST/Target"/>
+                  <listOptionValue builtIn="false" value="../Drivers/STM32F4xx_HAL_Driver/Inc"/>
+                  <listOptionValue builtIn="false" value="../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy"/>
+                  <listOptionValue builtIn="false" value="../Middlewares/Third_Party/FatFs/src"/>
+                  <listOptionValue builtIn="false" value="../Middlewares/ST/STM32_USB_Host_Library/Core/Inc"/>
+                  <listOptionValue builtIn="false" value="../Middlewares/ST/STM32_USB_Host_Library/Class/MSC/Inc"/>
+                  <listOptionValue builtIn="false" value="../Drivers/CMSIS/Device/ST/STM32F4xx/Include"/>
+                  <listOptionValue builtIn="false" value="../Drivers/CMSIS/Include"/>
+                  <listOptionValue builtIn="false" value="../Source/Includes"/>
+                </option>
+                <option id="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.otherflags.2" name="Other flags" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.option.otherflags" value="-ffunction-sections -fdata-sections -fstack-usage --specs=nano.specs" valueType="string"/>
+                <inputType id="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.input.2" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.compiler.input"/>
+              </tool>
+              <tool id="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.release.1" name="MCU G++ Compiler" superClass="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.release">
+                <option id="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.debuglevel.2" name="Debug Level" superClass="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.debuglevel" value="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.debuglevel.none" valueType="enumerated"/>
+                <option id="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.optimization.level.2" name="Optimization Level" superClass="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.optimization.level" value="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.optimization.level.optimizemore" valueType="enumerated"/>
+                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.definedsymbols.2" name="Define Symbols (-D)" superClass="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.definedsymbols" valueType="definedSymbols">
+                  <listOptionValue builtIn="false" value="USE_HAL_DRIVER"/>
+                  <listOptionValue builtIn="false" value="STM32F401xC"/>
+                  <listOptionValue builtIn="false" value="NDEBUG"/>
+                </option>
+                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.includepaths.2" name="Include Paths (-I)" superClass="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.includepaths" valueType="includePath">
+                  <listOptionValue builtIn="false" value="../Core/Inc"/>
+                  <listOptionValue builtIn="false" value="../FATFS/App"/>
+                  <listOptionValue builtIn="false" value="../FATFS/Target"/>
+                  <listOptionValue builtIn="false" value="../USB_HOST/App"/>
+                  <listOptionValue builtIn="false" value="../USB_HOST/Target"/>
+                  <listOptionValue builtIn="false" value="../Drivers/STM32F4xx_HAL_Driver/Inc"/>
+                  <listOptionValue builtIn="false" value="../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy"/>
+                  <listOptionValue builtIn="false" value="../Middlewares/Third_Party/FatFs/src"/>
+                  <listOptionValue builtIn="false" value="../Middlewares/ST/STM32_USB_Host_Library/Core/Inc"/>
+                  <listOptionValue builtIn="false" value="../Middlewares/ST/STM32_USB_Host_Library/Class/MSC/Inc"/>
+                  <listOptionValue builtIn="false" value="../Drivers/CMSIS/Device/ST/STM32F4xx/Include"/>
+                  <listOptionValue builtIn="false" value="../Drivers/CMSIS/Include"/>
+                  <listOptionValue builtIn="false" value="../Source/Includes"/>
+                </option>
+                <option id="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.otherflags.2" name="Other flags" superClass="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.option.otherflags" value="-ffunction-sections -fdata-sections -fstack-usage --specs=nano.specs -fno-rtti -fno-exceptions -fno-use-cxa-atexit" valueType="string"/>
+                <inputType id="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.input.2" superClass="com.st.stm32cube.ide.mcu.gnu.cross.cpp.compiler.input"/>
+              </tool>
+              <tool id="com.st.stm32cube.ide.mcu.gnu.cross.assembler.release.1" name="MCU GCC Assembler" superClass="com.st.stm32cube.ide.mcu.gnu.cross.assembler.release">
+                <option id="com.st.stm32cube.ide.mcu.gnu.cross.assembler.option.debuglevel.2" name="Debug Level" superClass="com.st.stm32cube.ide.mcu.gnu.cross.assembler.option.debuglevel" value="com.st.stm32cube.ide.mcu.gnu.cross.assembler.option.debuglevel.none" valueType="enumerated"/>
+                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.st.stm32cube.ide.mcu.gnu.cross.assembler.option.includepaths.2" name="Include Paths (-I)" superClass="com.st.stm32cube.ide.mcu.gnu.cross.assembler.option.includepaths" valueType="includePath">
+                  <listOptionValue builtIn="false" value="../Core/Inc"/>
+                </option>
+                <inputType id="com.st.stm32cube.ide.mcu.gnu.cross.assembler.input.2" superClass="com.st.stm32cube.ide.mcu.gnu.cross.assembler.input"/>
+              </tool>
+              <tool id="com.st.stm32cube.ide.mcu.gnu.cross.c.linker.release.1" name="MCU GCC Linker" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.linker.release">
+                <option id="com.st.stm32cube.ide.mcu.gnu.cross.c.linker.option.script.2" name="Linker Script (-T)" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.linker.option.script" value="../STM32F401CCUx_FLASH.ld" valueType="string"/>
+                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.st.stm32cube.ide.mcu.gnu.cross.c.linker.option.libs.2" name="Libraries (-l)" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.linker.option.libs" valueType="libs">
+                  <listOptionValue builtIn="false" value=":libnosys.a"/>
+                </option>
+                <option id="com.st.stm32cube.ide.mcu.gnu.cross.c.linker.option.otherflags.2" name="Other flags" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.linker.option.otherflags" value="-Wl,-Map=${BuildArtifactFileBaseName}.map -Wl,--gc-sections --specs=nano.specs -Wl,--start-group -lc -lm -Wl,--end-group" valueType="string"/>
+                <inputType id="com.st.stm32cube.ide.mcu.gnu.cross.c.linker.input.2" superClass="com.st.stm32cube.ide.mcu.gnu.cross.c.linker.input"/>
+              </tool>
+              <tool id="com.st.stm32cube.ide.mcu.gnu.cross.archiver.2" name="MCU GCC Archiver" superClass="com.st.stm32cube.ide.mcu.gnu.cross.archiver"/>
+              <tool id="com.st.stm32cube.ide.mcu.gnu.cross.objcopy.release.1" name="MCU GCC Object Copy" superClass="com.st.stm32cube.ide.mcu.gnu.cross.objcopy.release">
+                <option id="com.st.stm32cube.ide.mcu.gnu.cross.objcopy.option.outputformat.2" name="Output file format (-O)" superClass="com.st.stm32cube.ide.mcu.gnu.cross.objcopy.option.outputformat" value="com.st.stm32cube.ide.mcu.gnu.cross.objcopy.option.outputformat.ihex" valueType="enumerated"/>
+              </tool>
+              <tool id="com.st.stm32cube.ide.mcu.gnu.cross.size.release.1" name="MCU GCC Size" superClass="com.st.stm32cube.ide.mcu.gnu.cross.size.release"/>
+            </toolChain>
+          </folderInfo>
+          <sourceEntries>
+            <entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Core/Src"/>
+            <entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Core/Startup"/>
+            <entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Drivers/STM32F4xx_HAL_Driver/Src"/>
+            <entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="FATFS/App"/>
+            <entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="FATFS/Target"/>
+            <entry excluding="usbh_conf_template.c" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Middlewares/ST/STM32_USB_Host_Library/Core/Src"/>
+            <entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Middlewares/ST/STM32_USB_Host_Library/Class/MSC/Src"/>
+            <entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Middlewares/Third_Party/FatFs/src"/>
+            <entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="USB_HOST/App"/>
+            <entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="USB_HOST/Target"/>
+            <entry excluding="cidepe" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Source"/>
+          </sourceEntries>
+        </configuration>
+      </storageModule>
+      <storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+    </cconfiguration>
+  </storageModule>
+  <storageModule moduleId="cdtBuildSystem" version="4.0.0">
+    <project id="MulticronometroUsb.com.st.stm32cube.ide.mcu.gnu.cross.projecttype" name="Executable" projectType="com.st.stm32cube.ide.mcu.gnu.cross.projecttype"/>
+  </storageModule>
+  <storageModule moduleId="scannerConfiguration">
+    <autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
+    <scannerConfigBuildInfo instanceId="com.st.stm32cube.ide.mcu.gnu.cross.config.debug.1">
+      <autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
+    </scannerConfigBuildInfo>
+    <scannerConfigBuildInfo instanceId="com.st.stm32cube.ide.mcu.gnu.cross.config.release.1">
+      <autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
+    </scannerConfigBuildInfo>
+  </storageModule>
+  <storageModule moduleId="org.eclipse.cdt.core.LanguageSettingsProviders"/>
+  <storageModule moduleId="refreshScope" versionNumber="2">
+    <configuration configurationName="Debug">
+      <resource resourceType="PROJECT" workspacePath="/MulticronometroUsb"/>
+    </configuration>
+    <configuration configurationName="Release">
+      <resource resourceType="PROJECT" workspacePath="/MulticronometroUsb"/>
+    </configuration>
+  </storageModule>
+  <storageModule moduleId="com.st.stm32cube.ide.mcu.MCUInfo">
+    <MCUInfo>
+      <McuDeviceId>0x431</McuDeviceId>
+      <McuProductLine>STM32F401</McuProductLine>
+      <McuFamily>STM32F4</McuFamily>
+      <McuName>STM32F401CCUx</McuName>
+      <McuPackage>UFQFPN48</McuPackage>
+      <McuFlashSize>262144</McuFlashSize>
+      <McuSramSize>65536</McuSramSize>
+    </MCUInfo>
+  </storageModule>
 </cproject>
